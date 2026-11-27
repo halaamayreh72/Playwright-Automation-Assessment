@@ -1,0 +1,6 @@
+[    1867ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://parabank.parasoft.com/parabank/index.htm:1
+[    3049ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://parabank.parasoft.com/parabank/login.htm;jsessionid=1AC15D6CCEAFF746CF292F3F70CBE8CE:1
+[    3094ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://parabank.parasoft.com/parabank/login.htm;jsessionid=1AC15D6CCEAFF746CF292F3F70CBE8CE:1
+[    3413ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://parabank.parasoft.com/parabank/index.htm:1
+[    3967ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://parabank.parasoft.com/parabank/login.htm:1
+[    3991ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://parabank.parasoft.com/parabank/login.htm:1
